@@ -1,0 +1,39 @@
+// console.log(a);
+
+// var  a = 10 ; 
+
+// console.log(a);
+
+// for(let i = 1 ; i < 21 ; i++){
+//     if (i % 2 === 0){
+//         console.log(i)
+//     }
+// }
+
+// for(let i = 1 ; i < 11 ; i++){
+//         console.log(`5 * ${i} = ${5 * i}`)
+//         console.log("5 * " + i + " = " + 5*i)
+//         console.log("5 *" , i , "=" , 5*i)
+// }
+
+// function pj (...ppp){
+//     console.log(ppp)
+// }
+// pj(1,2,3,4,5)
+
+// function abcd (){
+//     let a = 10;
+//     return function(){
+//         console.log(a);
+//     }
+// }
+// abcd()();
+
+function discalc(discount){
+    return function (price){
+        return price - price * (discount / 100);
+    }
+}
+let ten = discalc(10);
+let twenty = discalc(20);
+console.log(ten(100));
