@@ -1,6 +1,6 @@
 // console.log(a);
 
-// var  a = 10 ; 
+// var  a = 10 ;
 
 // console.log(a);
 
@@ -29,11 +29,24 @@
 // }
 // abcd()();
 
-function discalc(discount){
-    return function (price){
-        return price - price * (discount / 100);
-    }
-}
-let ten = discalc(10);
-let twenty = discalc(20);
-console.log(ten(100));
+// function discalc(discount) {
+//   return function (price) {
+//     return price - price * (discount / 100);
+//   };
+// }
+// let ten = discalc(10);
+// let twenty = discalc(20);
+// console.log(ten(100));
+
+// let arr = [1, 2, 3, 4, 5];
+// let [a, b, , c] = arr;
+// console.log(a);
+// console.log(b);
+// console.log(c);
+// console.log(arr);
+
+// let arr = [2, 34, 54, 26, 10];
+// let newarr = arr.filter(function (val) {
+//   return val > 10;
+// });
+// console.log(newarr);
