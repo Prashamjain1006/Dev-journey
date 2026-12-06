@@ -50,3 +50,9 @@
 //   return val > 10;
 // });
 // console.log(newarr);
+
+// let arr = [10, 20, 30];
+// let newarr = arr.reduce(function (value, val) {
+//   return (val = value + val);
+// }, 0);
+// console.log(newarr);
